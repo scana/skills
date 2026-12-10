@@ -1,7 +1,6 @@
 ---
 name: unslop
 description: Cut AI tells from any writing. Scan for predictable AI phrases, structures, and formatting, then rewrite it to sound direct and human.
-disable-model-invocation: true
 ---
 
 # Unslop
